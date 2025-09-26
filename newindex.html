@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic Concept Mapper</title>
+  <link rel="stylesheet" href="./newstyle.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <h1>Dynamic Concept Mapper</h1>
+  
+  <div class="search-container">
+    <input id="searchInput" placeholder="Search any topic e.g., Photosynthesis, Computer…" />
+    <button id="searchBtn">Search</button>
+  </div>
+  <p class="tip">Press Enter or click Search. Then click a node to see details.</p>
+  
+  <div class="main">
+    <div id="detailsBox" class="details-box">
+      <h2>Details</h2>
+      <p>Search and click a node to see details here.</p>
+    </div>
+    <div id="treeBox" class="tree-box"></div>
+  </div>
+
+  <script src="./newscript.js"></script>
+</body>
+</html>
